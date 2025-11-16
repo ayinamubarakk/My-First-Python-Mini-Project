@@ -1,2 +1,53 @@
+#Define the menu of resturant
+menu = {
+     'Pizza': 300,
+     'Biryani': 200,
+     'Fries' : 100,
+     'Pasta' : 250,
+     'Salad': 80,
+}
+#Greetings 
+print("Welome to Aena's Resturant")
+print("Pizza: Rs300\nBiryani: Rs200\nFries: Rs100\nPasta: Rs250\nSalad: Rs80")
+
+order_total = 0
+
+item1 = input("Enter the name of item you want to order:")
+if item1 in menu:
+    order_total += menu[item1] 
+    print(f"Your item {item1} has been added to your order!")
+
+else:
+    print(f"Ordered item {item1} is not available.")
+
+another_order = input("Do you want to add another item? (Yes/No):")
+
+if another_order == "Yes":
+    item2 = input("Enter the name of your second item:")
+if item2 in menu:
+    order_total += menu[item2]
+
+    print(f"Your item {item2} has been added to your order!")
+
+else:
+    print(f"Ordered item {item2} is not available!")
+
+print(f"The total amount of items to pay is {order_total}")
+
+
+
+
+
+
+
+
+          
+
+
+
+
+
+
+
 
 
